@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Felmic Laboratories - Complete diagnostic services, medical equipment, consumables, hospital furniture & orthopedics. Early Testing Campaign with special prices. WhatsApp available on all numbers.">
+    <meta name="keywords" content="medical laboratory Nairobi, lab tests Kenya, medical equipment supplier, hospital beds, campaign prices, hormone testing, tumor markers, WhatsApp">
+    <title>Felmic Laboratories | Early Testing Campaign | Complete Lab & Medical Supplies | powered by llara Health</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #f5faff; color: #13294b; line-height: 1.5; scroll-behavior: smooth; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        header { background: white; box-shadow: 0 4px 20px rgba(0,0,0,0.03); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #e6edf4; }
+        .header-flex { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 16px 0; gap: 20px; }
+        .logo-area { display: flex; align-items: center; gap: 14px; }
+        .logo-icon { background: linear-gradient(145deg, #0b3b5f, #0a2f4a); width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 28px; color: white; }
+        .logo-text h1 { font-size: 1.7rem; font-weight: 800; background: linear-gradient(135deg, #0c4e6e, #1f6e96); background-clip: text; -webkit-background-clip: text; color: transparent; }
+        .logo-text .tag { font-size: 0.75rem; color: #5f7f9c; }
+        .powered-badge { background: #eef3fc; padding: 8px 20px; border-radius: 40px; font-size: 0.85rem; font-weight: 600; color: #1a5d7e; display: flex; align-items: center; gap: 10px; border: 1px solid #dae9f5; }
+        nav ul { display: flex; gap: 28px; list-style: none; }
+        nav a { text-decoration: none; font-weight: 600; color: #1e4c6e; transition: 0.2s; }
+        nav a:hover { color: #0088cc; }
+        
+        /* Campaign Banner */
+        .campaign-banner { background: linear-gradient(135deg, #e63946, #c1121f); color: white; padding: 20px 0; position: relative; overflow: hidden; }
+        .campaign-content { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+        .campaign-badge { background: #ffd166; color: #c1121f; padding: 8px 20px; border-radius: 40px; font-weight: 800; font-size: 1.2rem; }
+        .campaign-date { font-size: 1rem; font-weight: 500; }
+        .campaign-cta { background: white; color: #c1121f; padding: 10px 24px; border-radius: 40px; text-decoration: none; font-weight: 700; transition: 0.2s; }
+        .campaign-cta:hover { transform: scale(1.02); }
+        
+        .hero { background: linear-gradient(105deg, #eef5fc 0%, #ffffff 70%); padding: 56px 0 48px; border-bottom: 1px solid #e2edf7; }
+        .hero-grid { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: space-between; }
+        .hero-content { flex: 1; }
+        .hero-content h2 { font-size: 2.8rem; font-weight: 800; color: #083452; line-height: 1.2; margin-bottom: 20px; }
+        .hero-stats { display: flex; gap: 28px; margin: 24px 0 20px; flex-wrap: wrap; }
+        .stat-box { background: white; border-radius: 28px; padding: 12px 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.02); border: 1px solid #e2edf7; }
+        .stat-number { font-size: 1.8rem; font-weight: 800; color: #0f6b8f; line-height: 1; }
+        .cta-button { display: inline-block; background: #0b3b5f; color: white; padding: 14px 32px; border-radius: 40px; text-decoration: none; font-weight: 600; margin-top: 24px; transition: 0.2s; margin-right: 12px; }
+        .cta-button:hover { background: #1f6392; transform: translateY(-2px); }
+        .pill-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+        .pill { background: white; border-radius: 60px; padding: 8px 20px; font-weight: 500; font-size: 0.85rem; border: 1px solid #cde0ed; color: #1f6392; }
+        
+        /* Mission Vision */
+        .mission-vision { background: white; border-radius: 32px; padding: 40px; margin: 40px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; border: 1px solid #e6edf4; }
+        .mv-card { text-align: center; }
+        .mv-card i { font-size: 2.5rem; color: #0f6b8f; margin-bottom: 16px; }
+        
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; margin: 60px 0 40px; }
+        .service-card { background: white; border-radius: 28px; padding: 28px 24px; border: 1px solid #e8f0f8; transition: transform 0.2s; }
+        .service-card:hover { transform: translateY(-4px); }
+        .service-card i { font-size: 2.5rem; color: #0f6b8f; margin-bottom: 20px; }
+        .service-card h3 { font-size: 1.35rem; margin-bottom: 12px; font-weight: 700; color: #0e3a57; }
+        
+        .campaign-prices { background: #fff8e7; border-radius: 32px; padding: 32px; margin: 40px 0; border: 2px solid #ffd166; }
+        .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+        .test-item { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #ffe0a3; }
+        .testimonials { background: #eef3fc; border-radius: 32px; padding: 40px; margin: 40px 0; text-align: center; }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 28px; }
+        .testimonial-card { background: white; border-radius: 24px; padding: 24px; text-align: left; }
+        .stars { color: #f5b042; margin-bottom: 12px; }
+        
+        .search-section { padding: 48px 0 32px; background: white; border-radius: 40px 40px 0 0; margin-top: 20px; }
+        .section-title { font-size: 2rem; font-weight: 700; margin-bottom: 8px; color: #083452; }
+        .section-sub { color: #527a9b; margin-bottom: 32px; font-weight: 400; }
+        .search-tabs { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+        .tab-btn { background: none; border: none; font-weight: 600; padding: 8px 20px; border-radius: 40px; cursor: pointer; color: #4a6f8e; font-size: 0.85rem; transition: 0.2s; }
+        .tab-btn.active { background: #0b3b5f; color: white; }
+        .search-bar { margin-bottom: 36px; }
+        .search-bar input { width: 100%; padding: 14px 24px; border: 1px solid #cbdde9; border-radius: 60px; font-size: 1rem; font-family: inherit; }
+        .search-bar input:focus { outline: none; border-color: #0b3b5f; box-shadow: 0 0 0 3px rgba(11,59,95,0.1); }
+        .price-table-wrapper { overflow-x: auto; border-radius: 24px; background: white; box-shadow: 0 8px 24px rgba(0,0,0,0.05); border: 1px solid #eef3fa; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+        th { text-align: left; padding: 14px 12px; background: #fafdff; font-weight: 700; color: #124263; border-bottom: 1px solid #e6edf4; }
+        td { padding: 10px 12px; border-bottom: 1px solid #f0f5fa; }
+        .price { font-weight: 700; color: #1a754c; white-space: nowrap; }
+        .no-results { text-align: center; padding: 48px; color: #7d9aba; }
+        
+        .contact-strip { display: flex; flex-wrap: wrap; gap: 24px; margin: 48px 0 32px; justify-content: space-between; }
+        .contact-card { background: white; border-radius: 28px; padding: 24px; flex: 1; min-width: 240px; border: 1px solid #e6edf4; transition: transform 0.2s; }
+        .contact-card:hover { transform: translateY(-4px); }
+        .contact-card i { font-size: 1.8rem; color: #0f6b8f; margin-bottom: 16px; }
+        .contact-card h4 { font-size: 1.2rem; margin-bottom: 12px; color: #0b3b5f; }
+        .contact-detail { font-size: 1rem; font-weight: 600; color: #1e4c6e; margin: 8px 0; }
+        .contact-note { font-size: 0.8rem; color: #6f8eaa; margin-bottom: 12px; }
+        .whatsapp-link { display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 6px 14px; border-radius: 40px; text-decoration: none; font-size: 0.8rem; font-weight: 600; margin-right: 8px; margin-top: 8px; transition: 0.2s; }
+        .whatsapp-link:hover { background: #1da851; transform: scale(1.02); }
+        .call-link { display: inline-flex; align-items: center; gap: 8px; background: #0b3b5f; color: white; padding: 6px 14px; border-radius: 40px; text-decoration: none; font-size: 0.8rem; font-weight: 600; margin-top: 8px; transition: 0.2s; }
+        .call-link:hover { background: #1f6392; transform: scale(1.02); }
+        .hours { background: #eef3fc; border-radius: 28px; padding: 24px; margin: 20px 0; }
+        .map-container { border-radius: 24px; overflow: hidden; margin: 30px 0; height: 300px; }
+        .footer { background: #0a2f44; color: #cfe2f0; padding: 48px 0 24px; margin-top: 48px; }
+        .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
+        .footer a { color: #bedcf5; text-decoration: none; }
+        .copyright { text-align: center; padding-top: 32px; font-size: 0.8rem; border-top: 1px solid #235b79; margin-top: 32px; }
+        .floating-buttons { position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 12px; z-index: 999; }
+        .float-btn { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.25); text-decoration: none; transition: transform 0.2s; }
+        .float-btn:hover { transform: scale(1.08); }
+        .whatsapp { background: #25D366; }
+        .call { background: #0b3b5f; }
+        @media (max-width: 780px) { .hero-content h2 { font-size: 2rem; } .header-flex { flex-direction: column; align-items: flex-start; } nav ul { flex-wrap: wrap; gap: 18px; } .contact-strip { flex-direction: column; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo-area"><div class="logo-icon">F</div><div class="logo-text"><h1>FELMIC LABORATORY</h1><div class="tag">Diagnostics • Medical Equipment • Hospital Furniture</div></div></div>
+        <div class="powered-badge"><i class="fas fa-microchip"></i> powered by llara Health</div>
+        <nav><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#campaign">Campaign</a></li><li><a href="#pricelist">Full Catalog</a></li><li><a href="#contacts">Contact</a></li></ul></nav>
+    </div>
+</header>
+
+<!-- CAMPAIGN BANNER -->
+<div class="campaign-banner">
+    <div class="container campaign-content">
+        <div><span class="campaign-badge">🔥 EARLY TESTING CAMPAIGN 🔥</span></div>
+        <div><i class="fas fa-calendar-alt"></i> 11 May 2026 – 11 July 2026</div>
+        <div><i class="fas fa-clock"></i> Results in 4 Hours TAT</div>
+        <a href="#campaign" class="campaign-cta">View Special Prices →</a>
+    </div>
+</div>
+
+<section class="hero" id="home">
+    <div class="container hero-grid">
+        <div class="hero-content">
+            <h2>Early Testing. Better Living. <span style="color:#e63946;">Special Campaign Prices!</span></h2>
+            <p>Complete diagnostic services, medical equipment, surgical supplies, hospital furniture & orthopedics. Trusted by ABM Hospital (surgical items supplier) & Maranatha Restoration Homes (lab testing partner).</p>
+            <div class="hero-stats"><div class="stat-box"><div class="stat-number">10,000+</div><div>Patients Served</div></div><div class="stat-box"><div class="stat-number">4 HRS</div><div>Campaign TAT</div></div><div class="stat-box"><div class="stat-number">100+</div><div>Tests Available</div></div></div>
+            <a href="#campaign" class="cta-button"><i class="fas fa-tags"></i> View Campaign Prices</a>
+            <a href="#pricelist" class="cta-button" style="background:#1e6f5c;"><i class="fas fa-search"></i> Full Catalog</a>
+            <div class="pill-group"><span class="pill"><i class="fas fa-microscope"></i> Upperhill & Thika Hubs</span><span class="pill"><i class="fas fa-handshake"></i> Partner: Maranatha Restoration Homes</span><span class="pill"><i class="fas fa-scalpel"></i> ABM Surgical Supplier</span></div>
+        </div>
+        <div class="hero-illustration" style="background:#dceaf5; border-radius:36px; padding:30px; text-align:center;"><i class="fas fa-chalkboard-user" style="font-size: 52px; color:#0c4e6e;"></i><p style="margin-top:12px; font-weight:600;">In Collaboration with<br>Vision Klik & llara Health</p></div>
+    </div>
+</section>
+
+<!-- MISSION & VISION -->
+<div class="container">
+    <div class="mission-vision">
+        <div class="mv-card"><i class="fas fa-bullseye"></i><h3>Our Mission</h3><p>To provide world-class laboratory services and medical supplies that enhance quality of life through accurate diagnostics and reliable medical technology.</p></div>
+        <div class="mv-card"><i class="fas fa-eye"></i><h3>Our Vision</h3><p>To be the leading integrated healthcare solutions provider in East Africa, recognized for excellence in diagnostics and medical equipment supply.</p></div>
+        <div class="mv-card"><i class="fas fa-heartbeat"></i><h3>Our Philosophy</h3><p>Bridging the gap between advanced technology and clinical care, empowering medical facilities to deliver accurate and timely healthcare services.</p></div>
+    </div>
+</div>
+
+<div class="container" id="services"><div class="services-grid"><div class="service-card"><i class="fas fa-flask"></i><h3>Lab Test Referrals</h3><p>100+ tests including hormones, tumor markers, infectious diseases — campaign prices available!</p></div><div class="service-card"><i class="fas fa-microscope"></i><h3>Lab Setup & Equipping</h3><p>Turnkey clinical labs, automation & high-end analyzers.</p></div><div class="service-card"><i class="fas fa-syringe"></i><h3>Reagents & Consumables</h3><p>High-grade supplies, rapid kits, dialysis consumables.</p></div><div class="service-card"><i class="fas fa-heartbeat"></i><h3>Medical Equipment</h3><p>Autoclaves, centrifuges, monitors, glucometers, and more.</p></div><div class="service-card"><i class="fas fa-bed"></i><h3>Hospital Furniture</h3><p>Hospital beds, delivery beds, examination tables, wheelchairs, walking aids.</p></div><div class="service-card"><i class="fas fa-truck"></i><h3>Cold Chain Logistics</h3><p>Safe transport of sensitive materials & reagents.</p></div></div></div>
+
+<!-- CAMPAIGN SPECIAL PRICES SECTION -->
+<div class="container" id="campaign">
+    <div class="campaign-prices">
+        <h2 style="font-size:1.8rem; margin-bottom:8px;"><i class="fas fa-tag"></i> EARLY TESTING CAMPAIGN</h2>
+        <p><strong>📅 11 May 2026 – 11 July 2026</strong> | ⚡ <strong>Results in 4 Hours TAT</strong> | 🩺 <strong>Accurate & Reliable</strong></p>
+        <p style="margin:15px 0;">In Collaboration with <strong>Vision Klik</strong> | Powered by <strong>llara Health</strong></p>
+        <div class="test-grid">
+            <div><div class="test-item"><span><strong>Metabolic & Diabetes Panel</strong><br><small>HbA1c + Insulin (Fasting)</small></span><span class="price">KES 1,500/2,000<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>Lipid Profile</strong><br><small>Cholesterol, TG, HDL, LDL</small></span><span class="price">KES 1,500<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>Liver Function (LFTs)</strong><br><small>Alb, ALT, AST, LDH, tBil, GGT, ALP</small></span><span class="price">KES 1,500<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>Thyroid Function</strong><br><small>TSH, fT3, fT4</small></span><span class="price">KES 2,500<br><span style="font-size:0.7rem;">4 HRS</span></span></div></div>
+            <div><div class="test-item"><span><strong>Bone & Joint Health</strong><br><small>Ca, Mg, Phos, ALP, Uric Acid</small></span><span class="price">KES 1,800<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>Vitamin D</strong><br><small>Serum</small></span><span class="price">KES 2,800<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>Cardiac Markers</strong><br><small>Troponine / CK-MB</small></span><span class="price">KES 3,000<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>NT pro BNP</strong><br><small>Cardiac</small></span><span class="price">KES 4,000<br><span style="font-size:0.7rem;">4 HRS</span></span></div></div>
+            <div><div class="test-item"><span><strong>Tumor Markers</strong><br><small>CA 125 / CA 19-9 / CA 15-3 / CEA / AFP</small></span><span class="price">KES 1,700 each<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>Full Hormonal Profile</strong><br><small>TSH, FSH, LH, PRL, Progesterone, Testosterone/E2</small></span><span class="price">KES 10,000<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>AMH (Anti-Müllerian Hormone)</strong><br><small>Reproductive Health</small></span><span class="price">KES 4,000<br><span style="font-size:0.7rem;">4 HRS</span></span></div>
+            <div class="test-item"><span><strong>A.N.A (Autoimmune)</strong><br><small>Serum</small></span><span class="price">KES 3,000<br><span style="font-size:0.7rem;">4 HRS</span></span></div></div>
+        </div>
+        <p style="margin-top:25px; text-align:center;"><strong>📍 Locations:</strong> Nairobi Metropolitan Area & Kiambu County | <strong>📞 Book Today:</strong> <a href="tel:+254731920718" style="color:#c1121f; font-weight:700;">0731 920 718</a> / <a href="tel:+254721431744" style="color:#c1121f; font-weight:700;">0721 431 744</a> (Lab Manager) | <strong>💬 WhatsApp:</strong> <a href="https://wa.me/254731920718" style="color:#25D366; font-weight:700;">Chat Now</a></p>
+    </div>
+</div>
+
+<div class="container"><div class="testimonials"><h3>What Our Partners Say</h3><div class="testimonial-grid"><div class="testimonial-card"><div class="stars">★★★★★</div><p>"Felmic supplies our surgical instruments with exceptional quality and reliability. Our theatre operations depend on them."</p><p style="margin-top:12px; font-weight:600;">— ABM Hospital (Surgical Items Partner)</p></div><div class="testimonial-card"><div class="stars">★★★★★</div><p>"They handle all our lab testing needs for Maranatha Restoration Homes. Accurate results, fast turnaround, great partnership."</p><p style="margin-top:12px; font-weight:600;">— Maranatha Restoration Homes</p></div><div class="testimonial-card"><div class="stars">★★★★★</div><p>"The campaign prices made quality testing affordable for our community. Highly recommend Felmic Laboratory."</p><p style="margin-top:12px; font-weight:600;">— Community Health Program</p></div></div></div></div>
+
+<section class="search-section" id="pricelist"><div class="container"><h2 class="section-title">📋 Complete Product & Price Catalog (All Items)</h2><p class="section-sub">Search by name, code, or keyword — try: "CBC", "HIV", "PSA", "Hospital bed", "Foley", "AMH", "Troponine", "Wheelchair"</p><div class="search-tabs"><button class="tab-btn active" data-tab="labtests">🧪 Lab Tests (100+)</button><button class="tab-btn" data-tab="consumables">🩺 Medical Consumables</button><button class="tab-btn" data-tab="equipment">🔬 Diagnostic Equipment</button><button class="tab-btn" data-tab="rapidtests">⚡ Rapid Test Kits</button><button class="tab-btn" data-tab="furniture">🛏️ Hospital Furniture & Orthopedics</button></div><div class="search-bar"><input type="text" id="searchInput" placeholder="🔍 Search by name, code, or keyword"></div><div class="price-table-wrapper"><table id="priceTable"><thead><tr><th>Product / Item</th><th>Specification</th><th>Price (KES)</th><th>Details</th></tr></thead><tbody id="tableBody"><tr><td colspan="4">Loading complete product catalog...</td></tr></tbody></table></div><p class="section-sub" style="margin-top:20px; font-size:0.8rem"><i class="fas fa-info-circle"></i> Prices subject to change. Call or WhatsApp for bulk orders, hospital furniture quotes & special discounts.</p></div></section>
+
+<!-- CONTACT SECTION WITH WHATSAPP ON ALL NUMBERS -->
+<div class="container" id="contacts">
+    <h2 class="section-title" style="margin-bottom:20px;">📞 Get in Touch</h2>
+    <div class="contact-strip">
+        <div class="contact-card">
+            <i class="fas fa-phone-alt"></i>
+            <h4>Sales & General Inquiries</h4>
+            <div class="contact-detail">📱 0720 032656</div>
+            <div class="contact-detail">📱 0731 920718</div>
+            <div class="contact-note">Equipment, consumables, bulk orders, hospital furniture</div>
+            <div>
+                <a href="https://wa.me/254720032656" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> WhatsApp 0720 032656</a>
+                <a href="https://wa.me/254731920718" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> WhatsApp 0731 920718</a>
+                <a href="tel:+254720032656" class="call-link"><i class="fas fa-phone"></i> Call Now</a>
+            </div>
+        </div>
+        <div class="contact-card">
+            <i class="fas fa-microscope"></i>
+            <h4>Lab Manager & Test Results</h4>
+            <div class="contact-detail">📱 0721 431744</div>
+            <div class="contact-note">Lab results, clinical support, referrals, test results inquiries</div>
+            <div>
+                <a href="https://wa.me/254721431744" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> WhatsApp Lab Manager</a>
+                <a href="tel:+254721431744" class="call-link"><i class="fas fa-phone"></i> Call Lab Manager</a>
+            </div>
+        </div>
+        <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h4>Official Email</h4>
+            <div class="contact-detail">felmiclaboratories@outlook.com</div>
+            <div class="contact-detail">ilaralabassociateservices@outlook.com</div>
+            <div class="contact-note">Send inquiries, reports & partnership requests</div>
+            <div>
+                <a href="mailto:felmiclaboratories@outlook.com" class="call-link" style="background:#1e6f5c;"><i class="fas fa-envelope"></i> Email Us</a>
+            </div>
+        </div>
+    </div>
+    <div class="hours">
+        <i class="fas fa-clock"></i> <strong>Opening Hours:</strong> Mon–Fri: 7:30 AM – 6:00 PM | Saturday: 8:00 AM – 2:00 PM | Sunday: Emergency only (Call Lab Manager)
+    </div>
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.849253142502!2d36.814164114754!3d-1.286067935998001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d043f6b2c1%3A0xb5024b1e2a2f5c!2sUpperhill%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1680000000000!5m2!1sen!2ske" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+    <div style="background:#eef3fc; border-radius:28px; padding:20px; text-align:center; margin-bottom:20px;">
+        <i class="fas fa-map-marker-alt"></i> <strong>Locations:</strong> Upperhill | Thika | Kileleshwa | Nairobi Metropolitan Area & Kiambu County
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div><h4 style="color:white;">FELMIC LABORATORY</h4><p>Est. 2022 | Premier healthcare solutions<br>Empowering facilities with advanced diagnostics, equipment & furniture.</p><div style="margin-top:12px;"><span style="background:rgba(255,255,255,0.1); padding:5px 12px; border-radius:40px;"><i class="fas fa-microchip"></i> powered by llara Health</span></div></div>
+        <div><h4 style="color:white;">Partners</h4><p>ABM Hospital (Surgical Items)<br>Maranatha Restoration Homes (Lab Testing)<br>Vision Klik · llara Health<br>Thika Dialysis</p></div>
+        <div><h4 style="color:white;">Quick links</h4><p><a href="#services">Services</a><br><a href="#campaign">Campaign Prices</a><br><a href="#pricelist">Full Catalog</a><br><a href="#contacts">Contact</a></p></div>
+    </div>
+    <div class="container copyright">© 2026 Felmic Laboratories — powered by llara Health. Early Testing Campaign: 11 May – 11 July 2026. WhatsApp available on all numbers.</div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="floating-buttons">
+    <a href="https://wa.me/254720032656" target="_blank" class="float-btn whatsapp"><i class="fab fa-whatsapp" style="color:white; font-size:28px;"></i></a>
+    <a href="tel:+254720032656" class="float-btn call"><i class="fas fa-phone-alt" style="color:white; font-size:24px;"></i></a>
+</div>
+
+<script>
+// ==================== COMPLETE DATA SETS (ALL ITEMS) ====================
+const labTests = [
+    { name: "Complete Blood Count (CBC)", code: "FHG", spec: "W.Blood", price: 700, info: "45 min" },
+    { name: "Malaria Rapid Test", code: "RT1", spec: "W.Blood", price: 300, info: "30 min" },
+    { name: "Malaria Blood Smear", code: "RT2", spec: "W.Blood", price: 200, info: "30 min" },
+    { name: "Hepatitis B Surface Ag", code: "RT3", spec: "Serum", price: 700, info: "30 min" },
+    { name: "Hepatitis C", code: "RT4", spec: "Serum", price: 800, info: "30 min" },
+    { name: "HIV Rapid Test", code: "RT5", spec: "Blood", price: 300, info: "30 min" },
+    { name: "HIV Confirmation", code: "RT6", spec: "Blood", price: 480, info: "30 min" },
+    { name: "H Pylori Antigen", code: "RT7", spec: "Stool", price: 720, info: "30 min" },
+    { name: "Salmonella Typhi", code: "RT8", spec: "Stool", price: 600, info: "30 min" },
+    { name: "Dengue Rapid Test", code: "RT9", spec: "Serum", price: 1200, info: "30 min" },
+    { name: "Pregnancy bHCG", code: "RT12", spec: "Urine", price: 180, info: "30 min" },
+    { name: "Syphilis VDRL", code: "RT14", spec: "Blood", price: 300, info: "30 min" },
+    { name: "Blood Grouping ABO", code: "RT15", spec: "Blood", price: 240, info: "30 min" },
+    { name: "tPSA", code: "IL01", spec: "Serum", price: 2000, info: "Campaign: 1700" },
+    { name: "CEA", code: "IL02", spec: "Serum", price: 1800, info: "Campaign: 1700" },
+    { name: "Pap Smear", code: "IL03", spec: "Swab", price: 1500, info: "3 days" },
+    { name: "AFP", code: "IL04", spec: "Serum", price: 1750, info: "Campaign: 1700" },
+    { name: "CA 125", code: "IL05", spec: "Serum", price: 2500, info: "Campaign: 1700" },
+    { name: "CA 19-9", code: "IL06", spec: "Serum", price: 2500, info: "Campaign: 1700" },
+    { name: "CA 15-3", code: "IL07", spec: "Serum", price: 2500, info: "Campaign: 1700" },
+    { name: "LH", code: "IL08", spec: "Serum", price: 1750, info: "Hormone" },
+    { name: "FSH", code: "IL09", spec: "Serum", price: 1750, info: "Hormone" },
+    { name: "TSH", code: "IL10", spec: "Serum", price: 1300, info: "Campaign: included in TFT" },
+    { name: "fT4", code: "IL11", spec: "Serum", price: 1300, info: "Thyroid" },
+    { name: "fT3", code: "IL12", spec: "Serum", price: 1300, info: "Thyroid" },
+    { name: "Thyroid Function Test", code: "IL13", spec: "Serum", price: 3600, info: "Campaign: 2500" },
+    { name: "Vitamin D", code: "IL14", spec: "Serum", price: 3000, info: "Campaign: 2800" },
+    { name: "Testosterone", code: "IL15", spec: "Serum", price: 2400, info: "Campaign price available" },
+    { name: "Progesterone", code: "IL16", spec: "Serum", price: 1900, info: "Hormone" },
+    { name: "Estradiol E2", code: "IL17", spec: "Serum", price: 2000, info: "Hormone" },
+    { name: "Prolactin", code: "IL18", spec: "Serum", price: 1800, info: "Hormone" },
+    { name: "PTH", code: "IL19", spec: "Serum", price: 3800, info: "Bone" },
+    { name: "Cortisol", code: "IL20", spec: "Serum", price: 2500, info: "Stress hormone" },
+    { name: "Insulin Fasting", code: "IL21", spec: "Serum", price: 2800, info: "Campaign: 2000" },
+    { name: "AMH", code: "IL22", spec: "Serum", price: 5500, info: "Campaign: 4000" },
+    { name: "CK-MB", code: "IL23", spec: "Serum", price: 3500, info: "Campaign: 3000" },
+    { name: "Troponine", code: "IL36", spec: "Serum", price: 3600, info: "Campaign: 3000" },
+    { name: "Troponine T", code: "IL37", spec: "Serum", price: 5500, info: "Campaign: 4000" },
+    { name: "NT pro BNP", code: "IL26", spec: "Serum", price: 5500, info: "Campaign: 4000" },
+    { name: "D-Dimer", code: "IL38", spec: "Blood", price: 2000, info: "Coagulation" },
+    { name: "Uric Acid", code: "IL39", spec: "Blood", price: 550, info: "Basic" },
+    { name: "BUN", code: "IL40", spec: "Serum", price: 550, info: "Kidney" },
+    { name: "Creatinine", code: "IL50", spec: "Serum", price: 550, info: "Kidney" },
+    { name: "Liver Profile", code: "IL54", spec: "Serum", price: 1950, info: "Campaign: 1500" },
+    { name: "UECs", code: "IL56", spec: "Serum", price: 1900, info: "Electrolytes" },
+    { name: "HbA1c", code: "IL59", spec: "Blood", price: 2000, info: "Campaign: 1500" },
+    { name: "Lipid Profile", code: "IL60", spec: "Serum", price: 2000, info: "Campaign: 1500" },
+    { name: "HIV ELISA", code: "IL61", spec: "Serum", price: 2000, info: "4 hrs" },
+    { name: "Vitamin B12", code: "IL64", spec: "Serum", price: 2500, info: "Nutrition" },
+    { name: "Ferritin", code: "IL65", spec: "Serum", price: 2500, info: "Iron" },
+    { name: "ANA", code: "IL66", spec: "Serum", price: 3500, info: "Campaign: 3000" },
+    { name: "Urine Culture", code: "IL77", spec: "Urine", price: 2100, info: "3-5 days" },
+    { name: "Blood Culture", code: "IL80", spec: "Blood", price: 3000, info: "5 days" },
+    { name: "CD4/CD8", code: "IL89", spec: "EDTA", price: 3000, info: "2 days" },
+    { name: "HIV Viral Load", code: "IL90", spec: "Plasma", price: 6500, info: "5 days" },
+    { name: "COVID PCR", code: "IL76", spec: "Swab", price: 6000, info: "24 hrs" },
+    { name: "Bone Profile", code: "IL31", spec: "Serum", price: 12000, info: "Complete" }
+];
+const consumables = [
+    { name: "BRANULAR G16-GREY", spec: "100's", price: 3120, info: "Cannula" },{ name: "BRANULARS G18-GREEN", spec: "100's", price: 2470, info: "Cannula" },{ name: "BRANULARS G20-PINK", spec: "100's", price: 2405, info: "Cannula" },{ name: "BRANULARS G22-BLUE", spec: "100's", price: 2340, info: "Cannula" },{ name: "FOLEY CATHETER 2WAY", spec: "10's", price: 6370, info: "Silicone" },{ name: "CIDEX SOLUTION 5L", spec: "Bottle", price: 2665, info: "Disinfectant" },{ name: "GAUZE ROLL 4PLY", spec: "1.5KG", price: 2535, info: "Surgical" },{ name: "GYNAECOLOGICAL GLOVES", spec: "25's", price: 4940, info: "Size 7.5" },{ name: "I.V GIVING SET", spec: "25's", price: 59, info: "With vent" },{ name: "NORMAL SALINE 500ML", spec: "30's", price: 715, info: "IV fluid" },{ name: "OXYGEN NASAL CANNULA", spec: "10's", price: 130, info: "Adult" },{ name: "PLASTIC GLOVES LARGE", spec: "100's", price: 325, info: "Disposable" },{ name: "POVIDONE IODINE 10%", spec: "500ML", price: 975, info: "Antiseptic" },{ name: "SAFETY BOX 5L", spec: "50's", price: 273, info: "Sharps disposal" },{ name: "SCALP VEIN G21", spec: "100's", price: 975, info: "IV access" },{ name: "STERILE SURGICAL GLOVES", spec: "50's", price: 2275, info: "Size 7.5" },{ name: "STERILE SURGICAL BLADE", spec: "100's", price: 754, info: "G15" },{ name: "SYRINGE 5ML", spec: "100's", price: 1235, info: "With needle" },{ name: "URINE BAG 2000ML", spec: "10's", price: 156, info: "Drainage" },{ name: "NYLON SUTURE 1 RB", spec: "Doz", price: 650, info: "Surgical" },{ name: "POLYGLACTIN SUTURE", spec: "Doz", price: 1560, info: "Absorbable" },{ name: "SILK SUTURE 1 RB", spec: "Doz", price: 585, info: "Non-absorbable" }
+];
+const equipment = [
+    { name: "Aneroid BP Monitor", spec: "unit", price: 2015, info: "Manual" },{ name: "Autoclave 18L", spec: "unit", price: 27950, info: "Portable" },{ name: "Autoclave 24L", spec: "unit", price: 37700, info: "Portable" },{ name: "Compressor Nebulizer", spec: "unit", price: 4680, info: "In stock" },{ name: "Digital Baby Scale", spec: "unit", price: 15600, info: "Digital" },{ name: "Digital Thermometer", spec: "unit", price: 715, info: "In stock" },{ name: "Fully Auto BP Monitor", spec: "unit", price: 9100, info: "Digital" },{ name: "Glucometer + 50 strips", spec: "kit", price: 5850, info: "On call plus" },{ name: "Pulse Oximeter", spec: "unit", price: 4940, info: "Finger tip" },{ name: "Vein Finder", spec: "unit", price: 16900, info: "IV access" },{ name: "Laryngoscope", spec: "set", price: 13650, info: "Airway" },{ name: "Centrifuge 6 tube", spec: "unit", price: 13650, info: "Round" },{ name: "Centrifuge 12 tube", spec: "Digital", price: 32500, info: "Digital" },{ name: "Microscope CX 107", spec: "unit", price: 37050, info: "Binocular" },{ name: "Hematology Analyzer EC30", spec: "unit", price: 520000, info: "Call for quote" },{ name: "Biochemistry Machine", spec: "SD1", price: 552500, info: "Call for quote" }
+];
+const rapidTests = [
+    { name: "Hepatitis C Kit", spec: "40 tests", price: 4290, info: "Accurate" },{ name: "H.Pylori Antibody", spec: "50 tests", price: 4810, info: "Accurate" },{ name: "Salmonella Typhi", spec: "25 tests", price: 4940, info: "Antigen" },{ name: "Urinalysis Strips", spec: "kit", price: 3250, info: "Multi-parameter" },{ name: "HCG Pregnancy", spec: "kit", price: 2730, info: "Rapid test" },{ name: "Malaria Rapid Test", spec: "40 tests", price: 2730, info: "HRP2" },{ name: "Drug of Abuse Panel", spec: "20 tests", price: 15600, info: "Multi-drug" }
+];
+const furniture = [
+    { name: "DOUBLE CRANK HOSPITAL BED", spec: "unit", price: 37700, info: "Manual" },{ name: "SINGLE CRANK HOSPITAL BED", spec: "unit", price: 30550, info: "Manual" },{ name: "2-CRANK HOSPITAL BED", spec: "unit", price: 45500, info: "Heavy duty" },{ name: "DELIVERY BED", spec: "unit", price: 52000, info: "Maternity" },{ name: "EMERGENCY TROLLEY", spec: "unit", price: 130000, info: "Stainless" },{ name: "EXAMINATION BED", spec: "unit", price: 32500, info: "Adjustable" },{ name: "AMBULANCE STRETCHER", spec: "unit", price: 110500, info: "Loading" },{ name: "THEATER TABLE", spec: "unit", price: 390000, info: "Operating" },{ name: "DRIP STAND", spec: "unit", price: 6240, info: "IV pole" },{ name: "PATIENT MONITOR 12\"", spec: "unit", price: 195000, info: "Multiparameter" },{ name: "WALKING STICK", spec: "pair", price: 1950, info: "Adjustable" },{ name: "CELLULAR PALSY WHEELCHAIR", spec: "unit", price: 57200, info: "Special" },{ name: "ELECTRIC WHEELCHAIR", spec: "unit", price: 169000, info: "Rechargeable" },{ name: "WALKING FRAME", spec: "unit", price: 8450, info: "Foldable" },{ name: "HINGED KNEE BRACE", spec: "unit", price: 7800, info: "Orthopedic" }
+];
+
+let currentTab = "labtests";
+function getData() { if(currentTab==="labtests") return labTests; if(currentTab==="consumables") return consumables; if(currentTab==="equipment") return equipment; if(currentTab==="rapidtests") return rapidTests; return furniture; }
+function renderTable(s=""){ let d=getData(); if(s.trim()){ let t=s.toLowerCase(); d=d.filter(i=>i.name.toLowerCase().includes(t)||(i.code&&i.code.toLowerCase().includes(t))); } let b=document.getElementById("tableBody"); if(!d.length){ b.innerHTML='<tr><td colspan="4" class="no-results">🔍 No items found. Try "CBC", "PSA", "hospital bed", "Foley", "AMH"</td></tr>'; return; } let h=""; d.forEach(i=>{h+=`<tr><td style="font-weight:500;">${escapeHtml(i.name)}${i.code?` <span style="font-size:0.7rem; color:#6f8eaa;">(${i.code})</span>`:''}</td><td>${escapeHtml(i.spec||'—')}</td><td class="price">KES ${i.price.toLocaleString('en-KE')}</td><td>${i.info||'Available'}</td></tr>`;}); b.innerHTML=h; }
+function escapeHtml(s){return String(s).replace(/[&<>]/g,function(m){if(m==='&') return '&amp;'; if(m==='<') return '&lt;'; if(m==='>') return '&gt;'; return m;});}
+document.querySelectorAll(".tab-btn").forEach(b=>{b.addEventListener("click",()=>{document.querySelectorAll(".tab-btn").forEach(btn=>btn.classList.remove("active")); b.classList.add("active"); currentTab=b.dataset.tab; renderTable(document.getElementById("searchInput").value);});});
+document.getElementById("searchInput").addEventListener("input",e=>renderTable(e.target.value));
+renderTable("");
+</script>
+</body>
+</html>
